@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+*.wav
+timing_files/
+.DS_Store

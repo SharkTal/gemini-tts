@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:04,000
+This is part of the test audio content.
+
+2
+00:00:05,000 --> 00:00:09,000
+We are generating a longer SRT file.
+
+3
+00:00:10,000 --> 00:00:14,000
+This file will be used to test the Gemini TTS functionality.
+
+4
+00:00:15,000 --> 00:00:19,000
+Each line has specific timestamps.
+
+5
+00:00:20,000 --> 00:00:24,000
+This simulates a real subtitle file.
+
+6
+00:00:25,000 --> 00:00:29,000
+Gemini TTS will convert this text to speech.
+
+7
+00:00:30,000 --> 00:00:34,000
+The generated audio files will be saved locally.
+
+8
+00:00:35,000 --> 00:00:39,000
+We can use this to test long audio generation.
+
+9
+00:00:40,000 --> 00:00:44,000
+This is part of the test audio content.
+
+10
+00:00:45,000 --> 00:00:49,000
+We are generating a longer SRT file.
+
+11
+00:00:50,000 --> 00:00:54,000
+This file will be used to test the Gemini TTS functionality.
+
+12
+00:00:55,000 --> 00:00:59,000
+Each line has specific timestamps.
